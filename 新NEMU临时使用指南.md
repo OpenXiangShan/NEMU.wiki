@@ -1,9 +1,6 @@
-新NEMU临时使用指南
-==================
-
 我们刚刚切换到 master 的 NEMU 作为香山的参考模拟器, master NEMU 的配置靠 menuconfig 传进去而不是 Makefile 参数. master 上的香山和 difftest 的 NEMU 相关脚本应该已经更新过了.
 
-## Quick Start Guide
+# Quick Start Guide
 
 要手动编译 NEMU 的话, 这里有几个简单的命令:
 
@@ -20,7 +17,7 @@ make
 
 如果熟悉 menuconfig 的话, 也可以自己`make menuconfig`改一些配置. 注意这个版本的NEMU有些配置可能会挂掉.
 
-## 新旧命令的对应
+# 新旧命令的对应
 
 ```sh
 make ISA=riscv64 XIANGSHAN=1 -j
