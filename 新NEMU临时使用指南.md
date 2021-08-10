@@ -9,7 +9,7 @@
 ```sh
 # 需要先 export NEMU_HOME=NEMU_POSITION
 cd $NEMU_HOME
-make defconfig riscv64-xs-ref_defconfig
+make riscv64-xs-ref_defconfig
 make
 ```
 
@@ -26,7 +26,7 @@ make ISA=riscv64 XIANGSHAN=1 -j
 对应
 
 ```sh
-make defconfig riscv64-xs_defconfig
+make riscv64-xs_defconfig
 make -j
 ```
 
@@ -37,6 +37,6 @@ make ISA=riscv64 SHARE=1 -j
 对应
 
 ```sh
-make defconfig riscv64-xs-ref_defconfig
+make riscv64-xs-ref_defconfig
 make -j
 ```
